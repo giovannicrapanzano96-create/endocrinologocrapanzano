@@ -1,0 +1,49 @@
+.prestazione{max-width:1180px;margin:auto;padding:0 6%;overflow-wrap:break-word}
+.prestazione nav,.altre{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 28px;padding:20px 0;border-bottom:1px solid var(--line);font-size:14px}
+.prestazione [aria-current]{font-weight:bold;text-decoration:underline;text-underline-offset:6px}
+.percorso,.numero,.scheda small,.altre small{font-size:12px;letter-spacing:1px;color:var(--muted)}
+.percorso{padding-top:30px;letter-spacing:0}
+.apertura,.riga{display:grid;align-items:start;grid-template-columns:36% minmax(0,1fr);gap:7%;padding:50px 0;border-top:1px solid var(--line)}
+.apertura{grid-template-columns:minmax(0,1.45fr) 1fr;align-items:center;border:0;padding:55px 0 64px}
+.apertura h1{font-size:clamp(38px,5.25vw,70px)}
+.prestazione p,.prestazione li,.prenotazione p{color:var(--muted);font-size:16px;line-height:1.75;margin:0 0 16px}
+.prestazione strong{color:var(--ink)}
+.apertura .lead{font-size:18px;margin:25px 0 30px}
+.scheda,.prepara{background:var(--soft)}
+.scheda{padding:46px 28px 25px;border-radius:100px 100px 0 0;text-align:center}
+.scheda svg{width:85px;height:85px}
+.prestazione h3,.scheda b{display:block;font:normal 23px Georgia;margin:10px 0}
+.scheda p,.prestazione .nota{font-size:14px}
+.scheda hr{border:0;border-top:1px solid #c9d3c5;margin:20px 0}
+.numero{display:block;margin-bottom:16px}
+.prestazione h2,.prenotazione h2{font-size:clamp(32px,3.8vw,46px);margin-bottom:20px}
+.prestazione ul,.prestazione ol{margin:0;padding-left:20px}
+.prestazione li::marker{color:#607659}
+.prestazione li{padding-left:6px;margin-bottom:12px}
+.prestazione ol li{padding-left:12px;margin-bottom:25px;font-size:15px}
+.prestazione ol li::marker{font:20px Georgia}
+.prepara{padding-inline:6%;margin-inline:-6.82%;border:0}
+.prepara li{list-style-type:"✓  ";border-bottom:1px solid #cdd8c8;padding-bottom:10px}
+.domande{padding:55px 0}
+details{border-bottom:1px solid var(--line)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:pointer;font:20px Georgia;padding:22px 0;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font:25px Arial;color:#607659}
+details[open] summary:after{content:"−"}
+details p{max-width:750px}
+.prenotazione{background:var(--ink);color:var(--paper);padding:55px 7%;display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.prenotazione em{color:#bccbb5}
+.prenotazione p{color:#dbe4d9;max-width:570px}
+.prenotazione .button{background:var(--paper);color:var(--ink)}
+.altre{padding:32px 6%;align-items:center}
+.altre a{font:18px Georgia;border-bottom:1px solid var(--sage,#778773)}
+@media(max-width:850px){
+.apertura,.riga{grid-template-columns:100%;gap:20px;padding-block:36px}
+.apertura h1{font-size:clamp(34px,8.5vw,56px)}
+.scheda{border-radius:0;padding:24px}
+.scheda svg{width:60px;height:60px}
+.prestazione nav{justify-content:flex-start;font-size:13px}
+.prestazione .button{gap:16px;padding:16px}
+.altre{flex-direction:column;align-items:start}
+summary{font-size:18px}
+}
